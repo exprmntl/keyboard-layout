@@ -32,7 +32,7 @@ const content: ArticleContent = {
     { id: "check", title: "How to tell which layout is active", body: <>
       <ol>
         <li>Open a blank document, away from a password or sensitive form.</li>
-        <li>Press Shift + 2. On standard US it types @; on Windows UK it types a double quote.</li>
+        <li>Press Shift + 2. On standard US it types @. On Windows UK it types a double quote. <Link href="/keyboard-layout-detector">Check whether my keyboard is US or UK</Link>.</li>
         <li>Press Shift + 3. Standard US produces #; Windows UK produces £.</li>
         <li>Check the input indicator and exact layout name to confirm the result.</li>
       </ol>

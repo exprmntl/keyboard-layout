@@ -47,6 +47,11 @@ export const articles = {
     description: "See the traditional French AZERTY layout, find @, €, accents and numbers, and select the right French keyboard input source on your computer.",
     category: "Layout reference", summary: "Find French accents and symbols, understand the number row, and check the exact AZERTY variant you use.",
   },
+  "french-azerty-legacy-vs-standard": {
+    path: "/learn/french-azerty-legacy-vs-standard", title: "French AZERTY Legacy vs Standard: Which Keyboard Layout Do I Have?",
+    description: "Compare the two French AZERTY layouts in Windows. Check three number-row keys, compare the diagrams, and find the shortcuts for @, brackets and French accents.",
+    category: "Layout comparison", summary: "Try the key to the left of 1, then compare the number row to identify your French input layout in Windows.",
+  },
   "german-keyboard-layout": {
     path: "/learn/german-keyboard-layout", title: "German QWERTZ Keyboard Layout: Symbols, Umlauts and Setup",
     description: "A German QWERTZ keyboard diagram with umlauts, ß, @, €, brackets and AltGr shortcuts, plus setup and swapped Y/Z troubleshooting.",
@@ -78,7 +83,7 @@ export const articles = {
     category: "Symbol guide", summary: "On a German keyboard, use AltGr + Q in Windows or Option + L on a Mac. On a UK keyboard, the shortcut also depends on which system you use.",
   },
   "how-to-type-square-brackets": {
-    path: "/learn/how-to-type-square-brackets", title: "How to type square brackets [ ] on your keyboard",
+    path: "/learn/how-to-type-square-brackets", title: "How to type square brackets [ ] on Mac and Windows",
     description: "Find the opening and closing square bracket keys on German, Swiss German, French AZERTY, US and UK keyboards, with separate Windows and Mac shortcuts.",
     category: "Symbol guide", summary: "For [ and ] on a German keyboard, hold AltGr and press 8 or 9 in Windows. On a German or Swiss German Mac, hold Option and press 5 or 6.",
   },
