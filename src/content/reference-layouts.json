@@ -1,4 +1,211 @@
 {
+  "frStandard": {
+    "name": "French (Standard, AZERTY)",
+    "variant": "French (Standard, AZERTY) on Windows",
+    "anchors": "F and J",
+    "rows": [
+      [
+        {
+          "key": "@",
+          "shift": "#"
+        },
+        {
+          "key": "à",
+          "shift": "1"
+        },
+        {
+          "key": "é",
+          "shift": "2"
+        },
+        {
+          "key": "è",
+          "shift": "3"
+        },
+        {
+          "key": "ê",
+          "shift": "4"
+        },
+        {
+          "key": "(",
+          "shift": "5"
+        },
+        {
+          "key": ")",
+          "shift": "6"
+        },
+        {
+          "key": "‘",
+          "shift": "7"
+        },
+        {
+          "key": "’",
+          "shift": "8"
+        },
+        {
+          "key": "«",
+          "shift": "9"
+        },
+        {
+          "key": "»",
+          "shift": "0"
+        },
+        {
+          "key": "'",
+          "shift": "\""
+        },
+        {
+          "key": "^",
+          "shift": "¨"
+        }
+      ],
+      [
+        {
+          "key": "a",
+          "shift": "A"
+        },
+        {
+          "key": "z",
+          "shift": "Z"
+        },
+        {
+          "key": "e",
+          "shift": "E"
+        },
+        {
+          "key": "r",
+          "shift": "R"
+        },
+        {
+          "key": "t",
+          "shift": "T"
+        },
+        {
+          "key": "y",
+          "shift": "Y"
+        },
+        {
+          "key": "u",
+          "shift": "U"
+        },
+        {
+          "key": "i",
+          "shift": "I"
+        },
+        {
+          "key": "o",
+          "shift": "O"
+        },
+        {
+          "key": "p",
+          "shift": "P"
+        },
+        {
+          "key": "-",
+          "shift": "–"
+        },
+        {
+          "key": "+",
+          "shift": "±"
+        }
+      ],
+      [
+        {
+          "key": "q",
+          "shift": "Q"
+        },
+        {
+          "key": "s",
+          "shift": "S"
+        },
+        {
+          "key": "d",
+          "shift": "D"
+        },
+        {
+          "key": "f",
+          "shift": "F"
+        },
+        {
+          "key": "g",
+          "shift": "G"
+        },
+        {
+          "key": "h",
+          "shift": "H"
+        },
+        {
+          "key": "j",
+          "shift": "J"
+        },
+        {
+          "key": "k",
+          "shift": "K"
+        },
+        {
+          "key": "l",
+          "shift": "L"
+        },
+        {
+          "key": "m",
+          "shift": "M"
+        },
+        {
+          "key": "/",
+          "shift": "\\"
+        },
+        {
+          "key": "*",
+          "shift": "½"
+        }
+      ],
+      [
+        {
+          "key": "<",
+          "shift": ">"
+        },
+        {
+          "key": "w",
+          "shift": "W"
+        },
+        {
+          "key": "x",
+          "shift": "X"
+        },
+        {
+          "key": "c",
+          "shift": "C"
+        },
+        {
+          "key": "v",
+          "shift": "V"
+        },
+        {
+          "key": "b",
+          "shift": "B"
+        },
+        {
+          "key": "n",
+          "shift": "N"
+        },
+        {
+          "key": ".",
+          "shift": "?"
+        },
+        {
+          "key": ",",
+          "shift": "!"
+        },
+        {
+          "key": ":",
+          "shift": "…"
+        },
+        {
+          "key": ";",
+          "shift": "="
+        }
+      ]
+    ]
+  },
   "us": {
     "name": "US QWERTY",
     "variant": "Standard US, ANSI character positions",

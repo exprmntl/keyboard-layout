@@ -4,7 +4,10 @@ import { sources } from "./sources";
 
 const content: ArticleContent = {
   related: ["german-keyboard-layout", "french-keyboard-layout", "how-to-type-at-sign"],
-  introduction: <p>To type a pair such as <code>[1]</code>, enter the opening bracket, release the modifier to type 1, then use the closing shortcut. On a US or UK keyboard the two bracket keys sit immediately to the right of P.</p>,
+  introduction: <>
+    <p>On a US or UK keyboard the two bracket keys sit immediately to the right of P. On other layouts the shortcut depends on your operating system.</p>
+    <p><a href="#mac">Find the Mac shortcut for your layout</a> or <a href="#windows">jump to Windows shortcuts</a>.</p>
+  </>,
   sections: [
     { id: "windows", title: "Opening and closing brackets on Windows", body: <>
       <GuideTable compact caption="Windows shortcuts for each half of the pair" headings={["Input layout", "Open [", "Close ]"]} rows={[

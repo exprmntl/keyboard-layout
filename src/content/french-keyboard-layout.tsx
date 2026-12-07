@@ -8,7 +8,7 @@ const content: ArticleContent = {
   related: ["german-keyboard-layout", "us-international-keyboard", "keyboard-typing-wrong-letters"],
   introduction: <>
     <p>A French AZERTY keyboard puts <strong>A Z E R T Y</strong> at the start of the top letter row. Compared with US QWERTY, A and Q exchange positions, W and Z exchange positions, and M moves to the home row. Accents and punctuation change much more than those first six letters suggest.</p>
-    <p>This guide shows <strong>French (Legacy, AZERTY) on Windows</strong>, the traditional PC arrangement. Belgian AZERTY, Apple French input sources, and newer French standard layouts are different variants. Match the exact input source before relying on a symbol shortcut.<Cite n={1} source={sources.frenchLayout} /></p>
+    <p>This guide shows <strong>French (Legacy, AZERTY) on Windows</strong>, the traditional PC arrangement. If your symbol keys differ, <Link href="/learn/french-azerty-legacy-vs-standard">compare French AZERTY Legacy and Standard</Link>. Belgian AZERTY and Apple French input sources also have their own mappings.<Cite n={1} source={sources.frenchLayout} /></p>
   </>,
   sections: [
     { id: "layout", title: "French AZERTY layout and number row", body: <>

@@ -12,8 +12,8 @@ const content: ArticleContent = {
   sections: [
     { id: "symptoms", title: "Match the symptom to a likely cause", body: <>
       <GuideTable caption="Common wrong-character patterns" headings={["What happens", "Possible explanation", "First check"]} rows={[
-        ["@ and double quotes exchange places", "US/UK input mismatch", <Link key="us-uk" href="/learn/us-vs-uk-keyboard">Compare US and UK symbol positions</Link>],
-        ["Y and Z are swapped", "QWERTY/QWERTZ mismatch", <Link key="german" href="/learn/german-keyboard-layout">Check the active QWERTZ variant</Link>],
+        ["@ and double quotes exchange places", "US/UK input mismatch", <><Link href="/keyboard-layout-detector">Check which layout is active</Link> or <Link href="/learn/us-vs-uk-keyboard">compare US and UK symbol positions</Link>.</>],
+        ["Y and Z are swapped", "QWERTY/QWERTZ mismatch", <><Link href="/keyboard-layout-detector">Check which layout is active</Link> or <Link href="/learn/german-keyboard-layout">compare the German QWERTZ diagram</Link>.</>],
         ["A/Q and W/Z are swapped", "QWERTY/AZERTY mismatch", <Link key="french" href="/learn/french-keyboard-layout">Compare the French AZERTY diagram</Link>],
         ["Apostrophe waits, or a following vowel gains an accent", "A dead-key input layout is active", <Link key="international" href="/learn/us-international-keyboard#apostrophe">Check US International and dead keys</Link>],
         ["U, I, O or nearby letters produce digits", "An embedded numeric keypad or firmware layer may be active", "Check Num Lock and the laptop’s documented Fn controls"],

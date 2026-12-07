@@ -86,6 +86,12 @@
 .reference-key small { font-size: .65rem; color: var(--reading-muted); min-height: .75rem; }
 .reference-key b { font-size: .95rem; font-weight: 500; align-self: center; }
 .reference-home { background: var(--reading-key); }
+.azerty-comparison { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr)); gap: 1rem; }
+.azerty-comparison .reference-keyboard { margin: .5rem 0; padding: .55rem; }
+.azerty-comparison .reference-row { gap: .12rem; }
+.azerty-comparison .reference-key { padding: .2rem .05rem; min-height: 2.6rem; }
+.azerty-comparison .reference-key small { font-size: .65rem; }
+.azerty-comparison .reference-key b { font-size: .85rem; }
 .reference-keyboard figcaption { margin-top: .8rem; color: var(--reading-muted); font-size: .75rem; line-height: 1.6; }
 .guide-download { display: inline-block; border: 1px solid var(--reading-border); border-radius: .5rem; padding: .85rem 1.1rem; background: var(--reading-soft); font-weight: 500; }
 @media (max-width: 480px) {
